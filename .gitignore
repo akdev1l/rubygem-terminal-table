@@ -1,0 +1,5 @@
+*.swp
+*.swo
+results_rubygem-terminal-table
+*.src.rpm
+/terminal-table-1.8.0.gem
