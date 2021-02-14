@@ -2,8 +2,8 @@
 %global gem_name terminal-table
 
 Name: rubygem-%{gem_name}
-Version: 1.8.0
-Release: 9%{?dist}
+Version: 3.0.0
+Release: 1%{?dist}
 Summary: Simple, feature rich ASCII table generation library
 License: MIT
 URL: https://github.com/tj/terminal-table
@@ -35,7 +35,7 @@ gem unpack %{SOURCE0}
 
 gem spec %{SOURCE0} -l --ruby > %{gem_name}.gemspec
 
-chmod -x README.rdoc lib/terminal-table/table.rb
+chmod -x lib/terminal-table/table.rb
 
 %build
 # Create the gem as gem install only works on a gem file
@@ -49,13 +49,8 @@ gem build %{gem_name}.gemspec
 mkdir -p %{buildroot}%{gem_dir}
 cp -a .%{gem_dir}/* \
         %{buildroot}%{gem_dir}/
+rm -r %{buildroot}/%{gem_instdir}/.github
 
-
-
-%check
-pushd .%{gem_instdir}
-rspec spec
-popd
 
 %files
 %dir %{gem_instdir}
@@ -70,13 +65,17 @@ popd
 %files doc
 %doc %{gem_docdir}
 %{gem_instdir}/Gemfile
+%{gem_instdir}/Gemfile.lock
 %doc %{gem_instdir}/History.rdoc
-%doc %{gem_instdir}/README.rdoc
+%doc %{gem_instdir}/README.md
 %{gem_instdir}/Rakefile
 %doc %{gem_instdir}/Todo.rdoc
 %{gem_instdir}/examples
 
 %changelog
+* Sun Feb 14 2021 Greg Hellings <greg.hellings@gmail.com> - 3.0.0-1
+- New version 3.0.0
+
 * Wed Jan 27 2021 Fedora Release Engineering <releng@fedoraproject.org> - 1.8.0-9
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_34_Mass_Rebuild
 
