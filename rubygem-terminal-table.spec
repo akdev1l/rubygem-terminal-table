@@ -2,7 +2,7 @@
 %global gem_name terminal-table
 
 Name: rubygem-%{gem_name}
-Version: 3.0.0
+Version: 3.0.1
 Release: 1%{?dist}
 Summary: Simple, feature rich ASCII table generation library
 License: MIT
