@@ -3,7 +3,7 @@
 
 Name: rubygem-%{gem_name}
 Version: 3.0.1
-Release: 2%{?dist}
+Release: 3%{?dist}
 Summary: Simple, feature rich ASCII table generation library
 License: MIT
 URL: https://github.com/tj/terminal-table
@@ -73,6 +73,9 @@ rm -r %{buildroot}/%{gem_instdir}/.github
 %{gem_instdir}/examples
 
 %changelog
+* Fri Jan 21 2022 Fedora Release Engineering <releng@fedoraproject.org> - 3.0.1-3
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_36_Mass_Rebuild
+
 * Fri Jul 23 2021 Fedora Release Engineering <releng@fedoraproject.org> - 3.0.1-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
 
