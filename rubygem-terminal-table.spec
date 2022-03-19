@@ -2,8 +2,8 @@
 %global gem_name terminal-table
 
 Name: rubygem-%{gem_name}
-Version: 3.0.1
-Release: 3%{?dist}
+Version: 3.0.2
+Release: 1%{?dist}
 Summary: Simple, feature rich ASCII table generation library
 License: MIT
 URL: https://github.com/tj/terminal-table
@@ -65,7 +65,6 @@ rm -r %{buildroot}/%{gem_instdir}/.github
 %files doc
 %doc %{gem_docdir}
 %{gem_instdir}/Gemfile
-%{gem_instdir}/Gemfile.lock
 %doc %{gem_instdir}/History.rdoc
 %doc %{gem_instdir}/README.md
 %{gem_instdir}/Rakefile
@@ -73,6 +72,9 @@ rm -r %{buildroot}/%{gem_instdir}/.github
 %{gem_instdir}/examples
 
 %changelog
+* Sat Mar 19 2022 Greg Hellings <greg.hellings@gmail.com> - 3.0.2-1
+- New version 3.0.2
+
 * Fri Jan 21 2022 Fedora Release Engineering <releng@fedoraproject.org> - 3.0.1-3
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_36_Mass_Rebuild
 
